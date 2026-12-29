@@ -1,0 +1,255 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: #1b2233;
+  background: #f7f8fb;
+}
+
+.store header {
+  height: 70px;
+  background: #fff;
+  border-bottom: 1px solid #edf0f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+}
+
+.store-brand {
+  font:
+    700 20px "Manrope",
+    sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.store-brand span {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: #6267ef;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+
+.store header button {
+  border: 1px solid #e5e7ed;
+  background: white;
+  height: 38px;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+
+.store header b {
+  background: #6267ef;
+  color: white;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 6px;
+}
+
+.store main {
+  max-width: 1180px;
+  margin: auto;
+  padding: 28px 24px 100px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #eaecff, #f8f0ea);
+  border-radius: 16px;
+  padding: 48px;
+}
+
+.hero span {
+  color: #6267ef;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.hero h1 {
+  max-width: 520px;
+  margin: 10px 0 8px;
+  font:
+    700 38px "Manrope",
+    sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.hero p {
+  color: #777e8d;
+  margin: 0;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.catalog article {
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.product-art {
+  height: 220px;
+  display: grid;
+  place-items: center;
+  background: #edf0ff;
+}
+
+.product-art span {
+  width: 92px;
+  height: 92px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.75);
+  display: grid;
+  place-items: center;
+  color: #6267ef;
+  font:
+    700 32px "Manrope",
+    sans-serif;
+}
+
+.art-1 {
+  background: #edf5f1;
+}
+
+.art-1 span {
+  color: #60947d;
+}
+
+.art-2 {
+  background: #f7ede8;
+}
+
+.art-2 span {
+  color: #b77860;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info>span {
+  color: #9ba1ad;
+  font-size: 10px;
+}
+
+.product-info h2 {
+  font-size: 16px;
+  margin: 5px 0 14px;
+}
+
+.product-info div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-info strong {
+  font-size: 18px;
+}
+
+.product-info button {
+  border: 0;
+  background: #6267ef;
+  color: white;
+  height: 36px;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-weight: 700;
+}
+
+.success {
+  margin: 12px 6% 0;
+  background: #edf8f3;
+  color: #398a67;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.success button {
+  float: right;
+  border: 0;
+  background: transparent;
+  color: #398a67;
+}
+
+.cart-bar {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 340px;
+  min-height: 72px;
+  background: #20263a;
+  color: white;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  box-shadow: 0 15px 35px rgba(24, 29, 47, 0.22);
+}
+
+.cart-bar div strong,
+.cart-bar div span {
+  display: block;
+}
+
+.cart-bar div span {
+  color: #adb3c4;
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.cart-bar button {
+  border: 0;
+  background: #6267ef;
+  color: white;
+  height: 42px;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding: 28px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .catalog {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-bar {
+    left: 14px;
+    right: 14px;
+    width: auto;
+  }
+
+  .store main {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "paymint-payment-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,client,admin \"npm run dev --prefix server\" \"npm run dev --prefix client\" \"npm run dev --prefix admin\"",
+    "build": "npm run build --prefix client && npm run build --prefix admin",
+    "seed": "npm run seed --prefix server",
+    "install:all": "npm install --prefix server && npm install --prefix client && npm install --prefix admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
